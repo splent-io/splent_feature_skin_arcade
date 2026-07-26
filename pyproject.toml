@@ -28,7 +28,7 @@ cli_version = "1.11.0"
 # Preserved across refreshes: description, category, tags, env, and
 # requires.features_manual (dependencies invisible to static analysis).
 [tool.splent.contract]
-description = "skin_arcade — InnoSoft Days arcade look (design tokens + skin.css)"
+description = "InnoSoft Days arcade look (design tokens + skin.css)"
 archetype = "config"
 
 [tool.splent.contract.provides]
