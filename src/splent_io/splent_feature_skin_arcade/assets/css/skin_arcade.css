@@ -12,14 +12,24 @@ body.cms-public {
     background-size: 22px 22px;
 }
 
-body.cms-public h1,
-body.cms-public h2,
+/* The pixel display font is charming on the big showpieces but hard to read
+   at heading sizes, so it is reserved for the hero, the brand and the CTA;
+   every content heading uses the readable body font, still bold and on-brand. */
 body.cms-public .hero-title,
-body.cms-public .card__title,
-body.cms-public .section-title,
-body.cms-public .site-brand {
+body.cms-public .site-brand,
+body.cms-public .cta-banner h2 {
     font-family: 'Pixelify Sans', system-ui, cursive;
     letter-spacing: .5px;
+}
+body.cms-public h1,
+body.cms-public h2,
+body.cms-public h3,
+body.cms-public h4,
+body.cms-public .section-title,
+body.cms-public .card__title {
+    font-family: 'Roboto', system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0;
 }
 
 /* ── Header ─────────────────────────────────────────────────────────────── */
